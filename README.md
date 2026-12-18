@@ -26,9 +26,14 @@ Portofolio/
 │  ├─ Tugas 2/
 │  │  ├─ IMG_4320.MOV            ← rekaman asli 207 MB (tidak ikut Git)
 │  │  └─ tugas 2.mp4             ← versi web 6,4 MB (yang dipakai website)
-│  └─ UTS/
-│     ├─ Presentasi UTS_2300018324.mp4          ← video presentasi UTS (35,1 MB)
-│     └─ Surat Lamaran Pekerjaan_2300018324.pdf ← surat lamaran UTS (0,2 MB)
+│  ├─ UTS/
+│  │  ├─ Presentasi UTS_2300018324.mp4          ← video presentasi UTS (35,1 MB)
+│  │  └─ Surat Lamaran Pekerjaan_2300018324.pdf ← surat lamaran UTS (0,2 MB)
+│  └─ Proyek Ujian Akhir/
+│     ├─ Bukti Diskusi.mp4                       ← rekaman diskusi kelompok (66,9 MB)
+│     ├─ Digital Addiction Are We Too Dependent on Technology.pptx ← slide presentasi
+│     ├─ healthcare-11-02943 - jurnal 1.pdf      ← jurnal referensi 1
+│     └─ qtaa024 - jurnal 2.pdf                  ← jurnal referensi 2
 └─ README.md
 ```
 
@@ -157,6 +162,13 @@ Tugas UTS ada di `tugas/UTS/` dan terdiri dari dua file: video presentasi
 (`Surat Lamaran Pekerjaan_2300018324.pdf`, 1 halaman). Keduanya tampil sebagai
 satu kartu "UTS — Job Application Letter & Presentation": video bisa diputar
 langsung di popup, PDF terbuka di tab baru.
+
+### Proyek Ujian Akhir
+
+Folder `tugas/Proyek Ujian Akhir/` berisi tugas akhir proyek kelompok (Group 11
+— Saviors, Kelas E, UAD): video bukti diskusi (4:34, 66,9 MB), slide presentasi
+PPTX, dan dua jurnal referensi PDF. Semuanya ditampilkan sebagai satu kartu di
+bagian Assignments; video bisa diputar di popup, file lain bisa dibuka/diunduh.
 
 ## 4. Menambah sertifikat
 

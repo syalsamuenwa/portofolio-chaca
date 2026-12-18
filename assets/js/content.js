@@ -232,6 +232,49 @@ window.PORTFOLIO = {
      ------------------------------------------------------------------ */
   assignments: [
     {
+      number: 4,
+      course: "Final Exam Project",
+      title: "Proyek Ujian Akhir — Digital Addiction: Are We Too Dependent on Technology?",
+      semester: 7,
+      added: "2026-12-18",
+      status: "Submitted",
+      summary:
+        "Group 11 (Saviors) final exam project for Class E at Universitas Ahmad Dahlan. A podcast-style presentation exploring digital addiction, its impact on college students, and practical digital wellbeing strategies, supported by two journal references and a recorded discussion.",
+      highlights: [
+        "Presented the topic with Desi Putri (2300018272) as Group 11 — Saviors",
+        "Discussed digital addiction signs, student impact, and the mobile connectivity paradox",
+        "Referenced Han, Nagduar, & Yu (2023) and Vanden Abeele (2021) on digital wellbeing",
+        "Recorded a 4:34 group discussion as submission evidence",
+      ],
+      tags: ["Final Project", "Digital Addiction", "Presentation", "Group Work"],
+      files: [
+        {
+          label: "Bukti Diskusi.mp4 (66.9 MB)",
+          href: "tugas/Proyek Ujian Akhir/Bukti Diskusi.mp4",
+          type: "video",
+          note: "Group discussion recording, 4:34, 1920×1080.",
+        },
+        {
+          label: "Presentation Slides (PPTX)",
+          href: "tugas/Proyek Ujian Akhir/Digital Addiction Are We Too Dependent on Technology.pptx",
+          type: "pptx",
+          note: "Podcast presentation slides — 11 slides.",
+        },
+        {
+          label: "Journal 1 — Han, Nagduar, & Yu (2023), Healthcare (PDF)",
+          href: "tugas/Proyek Ujian Akhir/healthcare-11-02943 - jurnal 1.pdf",
+          type: "pdf",
+          note: "Digital addiction and related factors among college students.",
+        },
+        {
+          label: "Journal 2 — Vanden Abeele (2021), Communication Theory (PDF)",
+          href: "tugas/Proyek Ujian Akhir/qtaa024 - jurnal 2.pdf",
+          type: "pdf",
+          note: "Digital wellbeing as a dynamic construct.",
+        },
+      ],
+    },
+    {
       number: 3,
       course: "UTS Coursework",
       title: "UTS — Job Application Letter & Presentation",
