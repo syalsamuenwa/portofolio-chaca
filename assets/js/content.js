@@ -578,18 +578,5 @@ window.PORTFOLIO = {
         { label: "Certificate image (PNG)", href: "assets/img/Sertifikat/Sertifikat PARADOKS.png", type: "image" },
       ],
     },
-    {
-      id: "committee-certificates",
-      title: "Committee Certificates",
-      organizer: "Various UAD events",
-      category: "Organization",
-      role: "Committee",
-      description:
-        "A four-page collection of committee certificates from campus events.",
-      preview: "assets/img/Sertifikat/thumbs/kepanitiaan.jpg",
-      files: [
-        { label: "Committee certificates (PDF, 4 pages)", href: "assets/img/Sertifikat/Kepanitiaan Syalsa.pdf", type: "pdf" },
-      ],
-    },
   ],
 };
